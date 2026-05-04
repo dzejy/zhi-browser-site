@@ -1,0 +1,156 @@
+<!-- mockups/01-tabs.svg -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <linearGradient id="gradAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff6a8a"/><stop offset="50%" stop-color="#cc2a4a"/><stop offset="100%" stop-color="#881a3a"/>
+    </linearGradient>
+    <linearGradient id="gradPurple" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9d7fff"/><stop offset="100%" stop-color="#7c5cff"/>
+    </linearGradient>
+    <linearGradient id="gradBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0d1420"/><stop offset="100%" stop-color="#08111e"/>
+    </linearGradient>
+    <linearGradient id="gradTitleBar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#16161f"/><stop offset="100%" stop-color="#0e0e18"/>
+    </linearGradient>
+    <radialGradient id="gradGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff3a5a" stop-opacity="0.18"/><stop offset="100%" stop-color="#ff3a5a" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- canvas bg -->
+  <rect width="1600" height="1000" fill="#06101c"/>
+  <circle cx="120" cy="120" r="380" fill="url(#gradGlow)"/>
+  <circle cx="1480" cy="880" r="380" fill="url(#gradGlow)"/>
+
+  <!-- browser shell -->
+  <rect x="50" y="50" width="1500" height="900" rx="16" fill="url(#gradBg)" stroke="#1e2a3f" stroke-width="1"/>
+
+  <!-- title bar -->
+  <rect x="50" y="50" width="1500" height="36" rx="16" fill="url(#gradTitleBar)"/>
+  <rect x="50" y="70" width="1500" height="16" fill="url(#gradTitleBar)"/>
+  <circle cx="74" cy="68" r="5" fill="#ff3a5a"/>
+  <circle cx="92" cy="68" r="5" fill="#cc2a4a"/>
+  <circle cx="110" cy="68" r="5" fill="#881a3a"/>
+  <text x="780" y="73" font-family="Inter, sans-serif" font-size="11" fill="#64748b" text-anchor="middle">Zhi Browser — 标签系统</text>
+
+  <!-- tab bar bg -->
+  <rect x="50" y="86" width="1500" height="32" fill="#0a1118"/>
+
+  <!-- LEFT half: horizontal tabs -->
+  <!-- divider -->
+  <line x1="800" y1="86" x2="800" y2="950" stroke="#1e2a3f" stroke-width="1" stroke-dasharray="4 4"/>
+
+  <!-- horizontal trapezoid tabs (left) -->
+  <g font-family="Inter, sans-serif" font-size="12" fill="#e5edf5">
+    <path d="M60,118 L72,90 L188,90 L200,118 Z" fill="#162033"/>
+    <circle cx="82" cy="104" r="5" fill="#7c5cff"/><text x="94" y="108">GitHub · zhi</text>
+
+    <path d="M200,118 L212,90 L328,90 L340,118 Z" fill="#1e2a3f" stroke="#ff3a5a" stroke-width="1.2"/>
+    <circle cx="222" cy="104" r="5" fill="#ff3a5a"/><text x="234" y="108" fill="#ffffff">Zhi Docs · 当前</text>
+
+    <path d="M340,118 L352,90 L468,90 L480,118 Z" fill="#162033"/>
+    <circle cx="362" cy="104" r="5" fill="#4ade80"/><text x="374" y="108">YouTube</text>
+
+    <path d="M480,118 L492,90 L608,90 L620,118 Z" fill="#162033"/>
+    <circle cx="502" cy="104" r="5" fill="#fbbf24"/><text x="514" y="108">B 站 · 番剧</text>
+
+    <path d="M620,118 L632,90 L748,90 L760,118 Z" fill="#162033"/>
+    <circle cx="642" cy="104" r="5" fill="#3aafff"/><text x="654" y="108">知乎 · 周报</text>
+  </g>
+
+  <!-- dragging ghost tab -->
+  <g opacity="0.55">
+    <path d="M420,140 L432,112 L548,112 L560,140 Z" fill="#1e2a3f" stroke="#7c5cff" stroke-width="1.2"/>
+    <circle cx="442" cy="126" r="5" fill="#7c5cff"/>
+    <text x="454" y="130" font-family="Inter, sans-serif" font-size="12" fill="#e5edf5">拖拽中…</text>
+  </g>
+  <!-- cursor -->
+  <path d="M555,140 L555,162 L562,156 L568,168 L572,166 L566,154 L575,154 Z" fill="#ffffff" stroke="#000" stroke-width="0.6"/>
+
+  <!-- address bar (left) -->
+  <rect x="60" y="124" width="730" height="36" rx="8" fill="#0a1118"/>
+  <g font-family="Inter, sans-serif" font-size="11">
+    <rect x="68" y="132" width="22" height="22" rx="4" fill="#162033"/><rect x="94" y="132" width="22" height="22" rx="4" fill="#162033"/><rect x="120" y="132" width="22" height="22" rx="4" fill="#162033"/><rect x="146" y="132" width="22" height="22" rx="4" fill="#162033"/>
+    <rect x="180" y="132" width="420" height="22" rx="6" fill="#06101c" stroke="#1e2a3f"/>
+    <text x="192" y="147" fill="#94a3b8">zhi://newtab</text>
+    <rect x="610" y="132" width="120" height="22" rx="6" fill="#06101c" stroke="#1e2a3f"/>
+    <text x="622" y="147" fill="#64748b">🔍 Google</text>
+    <circle cx="750" cy="143" r="9" fill="#162033"/><text x="746" y="147" fill="#fbbf24">☾</text>
+    <circle cx="776" cy="143" r="9" fill="#162033"/><text x="772" y="147" fill="#94a3b8">⊞</text>
+  </g>
+
+  <!-- left content -->
+  <rect x="60" y="170" width="730" height="760" rx="8" fill="#0a1118"/>
+  <text x="425" y="540" font-family="Inter, sans-serif" font-size="22" font-weight="700" fill="#e5edf5" text-anchor="middle">水平标签栏</text>
+  <text x="425" y="568" font-family="Inter, sans-serif" font-size="13" fill="#94a3b8" text-anchor="middle">梯形标签 · 顶部横排 · 适合标签较少时</text>
+
+  <!-- RIGHT half: vertical tabs -->
+  <!-- title bar already drawn full width; right also has trapezoids on top -->
+  <g font-family="Inter, sans-serif" font-size="11" fill="#94a3b8">
+    <path d="M810,118 L822,90 L908,90 L920,118 Z" fill="#162033"/>
+    <text x="828" y="108">▤ 垂直模式</text>
+  </g>
+
+  <!-- right address bar -->
+  <rect x="810" y="124" width="730" height="36" rx="8" fill="#0a1118"/>
+  <g font-family="Inter, sans-serif" font-size="11">
+    <rect x="818" y="132" width="22" height="22" rx="4" fill="#162033"/><rect x="844" y="132" width="22" height="22" rx="4" fill="#162033"/><rect x="870" y="132" width="22" height="22" rx="4" fill="#162033"/>
+    <rect x="900" y="132" width="500" height="22" rx="6" fill="#06101c" stroke="#1e2a3f"/>
+    <text x="912" y="147" fill="#94a3b8">https://news.example.com</text>
+    <circle cx="1418" cy="143" r="9" fill="#162033"/><text x="1414" y="147" fill="#fbbf24">☾</text>
+    <circle cx="1444" cy="143" r="9" fill="#162033"/><text x="1440" y="147" fill="#94a3b8">⊞</text>
+  </g>
+
+  <!-- vertical tabs sidebar -->
+  <rect x="810" y="170" width="220" height="760" rx="8" fill="#0a1118"/>
+  <g font-family="Inter, sans-serif" font-size="12" fill="#e5edf5">
+    <rect x="822" y="182" width="196" height="36" rx="8" fill="#1e2a3f" stroke="#ff3a5a" stroke-width="1.2"/>
+    <circle cx="838" cy="200" r="6" fill="#ff3a5a"/><text x="852" y="204">Zhi Docs · 当前</text>
+
+    <rect x="822" y="226" width="196" height="36" rx="8" fill="#162033"/>
+    <circle cx="838" cy="244" r="6" fill="#7c5cff"/><text x="852" y="248" fill="#94a3b8">GitHub · zhi</text>
+
+    <rect x="822" y="270" width="196" height="36" rx="8" fill="#162033"/>
+    <circle cx="838" cy="288" r="6" fill="#4ade80"/><text x="852" y="292" fill="#94a3b8">YouTube</text>
+
+    <rect x="822" y="314" width="196" height="36" rx="8" fill="#162033"/>
+    <circle cx="838" cy="332" r="6" fill="#fbbf24"/><text x="852" y="336" fill="#94a3b8">B 站 · 番剧</text>
+
+    <rect x="822" y="358" width="196" height="36" rx="8" fill="#162033"/>
+    <circle cx="838" cy="376" r="6" fill="#3aafff"/><text x="852" y="380" fill="#94a3b8">知乎 · 周报</text>
+
+    <rect x="822" y="402" width="196" height="36" rx="8" fill="#162033"/>
+    <circle cx="838" cy="420" r="6" fill="#ff6a8a"/><text x="852" y="424" fill="#94a3b8">Twitter / X</text>
+
+    <rect x="822" y="446" width="196" height="36" rx="8" fill="#162033"/>
+    <circle cx="838" cy="464" r="6" fill="#94a3b8"/><text x="852" y="468" fill="#94a3b8">Notion 工作台</text>
+
+    <rect x="822" y="490" width="196" height="36" rx="8" fill="#162033"/>
+    <circle cx="838" cy="508" r="6" fill="#fbbf24"/><text x="852" y="512" fill="#94a3b8">Stack Overflow</text>
+  </g>
+  <text x="822" y="900" font-family="Inter, sans-serif" font-size="11" fill="#475569">+ 新建标签</text>
+
+  <!-- right main page area -->
+  <rect x="1040" y="170" width="500" height="760" rx="8" fill="#06101c" stroke="#1e2a3f"/>
+  <rect x="1060" y="190" width="460" height="120" rx="8" fill="#162033"/>
+  <rect x="1060" y="320" width="460" height="14" rx="4" fill="#1e2a3f"/>
+  <rect x="1060" y="344" width="380" height="10" rx="3" fill="#1e2a3f"/>
+  <rect x="1060" y="362" width="420" height="10" rx="3" fill="#1e2a3f"/>
+  <rect x="1060" y="380" width="300" height="10" rx="3" fill="#1e2a3f"/>
+  <rect x="1060" y="412" width="220" height="120" rx="8" fill="#162033"/>
+  <rect x="1300" y="412" width="220" height="120" rx="8" fill="#162033"/>
+  <rect x="1060" y="548" width="460" height="10" rx="3" fill="#1e2a3f"/>
+  <rect x="1060" y="566" width="400" height="10" rx="3" fill="#1e2a3f"/>
+  <rect x="1060" y="584" width="430" height="10" rx="3" fill="#1e2a3f"/>
+
+  <text x="1290" y="540" font-family="Inter, sans-serif" font-size="22" font-weight="700" fill="#e5edf5" text-anchor="middle" opacity="0">.</text>
+
+  <!-- bottom labels -->
+  <text x="425" y="930" font-family="Inter, sans-serif" font-size="13" fill="#94a3b8" text-anchor="middle">水平标签</text>
+  <text x="800" y="930" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#ff3a5a" text-anchor="middle">⇄ 一键切换</text>
+  <text x="1200" y="930" font-family="Inter, sans-serif" font-size="13" fill="#94a3b8" text-anchor="middle">垂直标签</text>
+</svg>

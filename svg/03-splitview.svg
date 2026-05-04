@@ -1,0 +1,139 @@
+<!-- mockups/03-splitview.svg -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <linearGradient id="gradAccent" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ff6a8a"/><stop offset="50%" stop-color="#cc2a4a"/><stop offset="100%" stop-color="#881a3a"/></linearGradient>
+    <linearGradient id="gradPurple" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#9d7fff"/><stop offset="100%" stop-color="#7c5cff"/></linearGradient>
+    <linearGradient id="gradBg" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#0d1420"/><stop offset="100%" stop-color="#08111e"/></linearGradient>
+    <linearGradient id="gradTitleBar" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#16161f"/><stop offset="100%" stop-color="#0e0e18"/></linearGradient>
+    <radialGradient id="gradGlow" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#ff3a5a" stop-opacity="0.18"/><stop offset="100%" stop-color="#ff3a5a" stop-opacity="0"/></radialGradient>
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+
+  <rect width="1600" height="1000" fill="#06101c"/>
+  <circle cx="120" cy="120" r="380" fill="url(#gradGlow)"/>
+  <circle cx="1480" cy="880" r="380" fill="url(#gradGlow)"/>
+
+  <!-- outer shell -->
+  <rect x="50" y="50" width="1500" height="900" rx="16" fill="url(#gradBg)" stroke="#1e2a3f"/>
+
+  <!-- LEFT browser (in shell) -->
+  <!-- left title -->
+  <rect x="50" y="50" width="750" height="36" fill="url(#gradTitleBar)"/>
+  <circle cx="74" cy="68" r="5" fill="#ff3a5a"/><circle cx="92" cy="68" r="5" fill="#cc2a4a"/><circle cx="110" cy="68" r="5" fill="#881a3a"/>
+  <text x="425" y="73" font-family="Inter, sans-serif" font-size="11" fill="#64748b" text-anchor="middle">B 站 — 视频</text>
+
+  <rect x="50" y="86" width="750" height="32" fill="#0a1118"/>
+  <g font-family="Inter, sans-serif" font-size="11">
+    <path d="M60,118 L72,90 L208,90 L220,118 Z" fill="#1e2a3f" stroke="#ff3a5a"/>
+    <circle cx="82" cy="104" r="5" fill="#fbbf24"/><text x="94" y="108" fill="#fff">B 站 · 推荐</text>
+    <path d="M220,118 L232,90 L348,90 L360,118 Z" fill="#162033"/>
+    <text x="240" y="108" fill="#94a3b8">动画</text>
+  </g>
+  <rect x="50" y="118" width="750" height="36" fill="#0a1118"/>
+  <g font-family="Inter, sans-serif" font-size="11">
+    <rect x="60" y="124" width="22" height="22" rx="4" fill="#162033"/><rect x="86" y="124" width="22" height="22" rx="4" fill="#162033"/><rect x="112" y="124" width="22" height="22" rx="4" fill="#162033"/>
+    <rect x="142" y="124" width="450" height="22" rx="6" fill="#06101c" stroke="#1e2a3f"/>
+    <text x="154" y="139" fill="#94a3b8">https://www.bilibili.com</text>
+    <rect x="600" y="124" width="120" height="22" rx="6" fill="#06101c" stroke="#1e2a3f"/>
+    <text x="612" y="139" fill="#64748b">🔍 Google</text>
+    <circle cx="740" cy="135" r="9" fill="#162033"/><text x="736" y="147" fill="#fbbf24">☾</text>
+    <circle cx="766" cy="135" r="9" fill="#162033"/><text x="762" y="139" fill="#94a3b8">⊞</text>
+  </g>
+
+  <!-- left content: video grid -->
+  <rect x="50" y="154" width="750" height="796" fill="#06101c"/>
+  <g>
+    <rect x="80" y="184" width="220" height="124" rx="6" fill="#162033"/>
+    <rect x="80" y="184" width="220" height="124" rx="6" fill="url(#gradAccent)" opacity="0.25"/>
+    <text x="190" y="252" font-family="Inter, sans-serif" font-size="22" fill="#ff6a8a" text-anchor="middle">▶</text>
+    <rect x="320" y="184" width="220" height="124" rx="6" fill="#162033"/>
+    <text x="430" y="252" font-family="Inter, sans-serif" font-size="22" fill="#7c5cff" text-anchor="middle">▶</text>
+    <rect x="560" y="184" width="220" height="124" rx="6" fill="#162033"/>
+    <text x="670" y="252" font-family="Inter, sans-serif" font-size="22" fill="#3aafff" text-anchor="middle">▶</text>
+    <rect x="80" y="320" width="220" height="14" rx="3" fill="#1e2a3f"/>
+    <rect x="80" y="340" width="160" height="10" rx="3" fill="#1e2a3f"/>
+    <rect x="320" y="320" width="220" height="14" rx="3" fill="#1e2a3f"/>
+    <rect x="320" y="340" width="180" height="10" rx="3" fill="#1e2a3f"/>
+    <rect x="560" y="320" width="220" height="14" rx="3" fill="#1e2a3f"/>
+    <rect x="560" y="340" width="140" height="10" rx="3" fill="#1e2a3f"/>
+
+    <rect x="80" y="380" width="220" height="124" rx="6" fill="#162033"/>
+    <text x="190" y="448" font-family="Inter, sans-serif" font-size="22" fill="#fbbf24" text-anchor="middle">▶</text>
+    <rect x="320" y="380" width="220" height="124" rx="6" fill="#162033"/>
+    <text x="430" y="448" font-family="Inter, sans-serif" font-size="22" fill="#4ade80" text-anchor="middle">▶</text>
+    <rect x="560" y="380" width="220" height="124" rx="6" fill="#162033"/>
+    <text x="670" y="448" font-family="Inter, sans-serif" font-size="22" fill="#ff6a8a" text-anchor="middle">▶</text>
+    <rect x="80" y="516" width="220" height="14" rx="3" fill="#1e2a3f"/>
+    <rect x="320" y="516" width="220" height="14" rx="3" fill="#1e2a3f"/>
+    <rect x="560" y="516" width="220" height="14" rx="3" fill="#1e2a3f"/>
+
+    <rect x="80" y="572" width="220" height="124" rx="6" fill="#162033"/>
+    <rect x="320" y="572" width="220" height="124" rx="6" fill="#162033"/>
+    <rect x="560" y="572" width="220" height="124" rx="6" fill="#162033"/>
+  </g>
+
+  <!-- divider seam -->
+  <line x1="800" y1="50" x2="800" y2="950" stroke="#000" stroke-width="2"/>
+
+  <!-- RIGHT browser -->
+  <rect x="800" y="50" width="750" height="36" fill="url(#gradTitleBar)"/>
+  <text x="1175" y="73" font-family="Inter, sans-serif" font-size="11" fill="#64748b" text-anchor="middle">GitHub — Repository</text>
+  <rect x="800" y="86" width="750" height="32" fill="#0a1118"/>
+  <g font-family="Inter, sans-serif" font-size="11">
+    <path d="M810,118 L822,90 L958,90 L970,118 Z" fill="#1e2a3f" stroke="#ff3a5a"/>
+    <circle cx="832" cy="104" r="5" fill="#e5edf5"/><text x="844" y="108" fill="#fff">github.com/zhi</text>
+    <path d="M970,118 L982,90 L1098,90 L1110,118 Z" fill="#162033"/>
+    <text x="990" y="108" fill="#94a3b8">PR #214</text>
+  </g>
+  <rect x="800" y="118" width="750" height="36" fill="#0a1118"/>
+  <g font-family="Inter, sans-serif" font-size="11">
+    <rect x="810" y="124" width="22" height="22" rx="4" fill="#162033"/><rect x="836" y="124" width="22" height="22" rx="4" fill="#162033"/><rect x="862" y="124" width="22" height="22" rx="4" fill="#162033"/>
+    <rect x="892" y="124" width="450" height="22" rx="6" fill="#06101c" stroke="#1e2a3f"/>
+    <text x="904" y="139" fill="#94a3b8">https://github.com/zhi/browser</text>
+    <rect x="1350" y="124" width="120" height="22" rx="6" fill="#06101c" stroke="#1e2a3f"/>
+    <text x="1362" y="139" fill="#64748b">🔍 Google</text>
+    <circle cx="1490" cy="135" r="9" fill="#162033"/><text x="1486" y="139" fill="#fbbf24">☾</text>
+    <circle cx="1516" cy="135" r="9" fill="#162033"/><text x="1512" y="139" fill="#94a3b8">⊞</text>
+  </g>
+
+  <!-- right content: github layout -->
+  <rect x="800" y="154" width="750" height="796" fill="#06101c"/>
+  <g font-family="Inter, sans-serif">
+    <text x="830" y="200" font-size="22" font-weight="700" fill="#e5edf5">zhi-team / browser</text>
+    <rect x="830" y="216" width="64" height="22" rx="11" fill="#162033"/><text x="862" y="231" font-size="11" fill="#94a3b8" text-anchor="middle">★ Star 1.2k</text>
+    <rect x="900" y="216" width="64" height="22" rx="11" fill="#162033"/><text x="932" y="231" font-size="11" fill="#94a3b8" text-anchor="middle">⑂ Fork 89</text>
+
+    <line x1="830" y1="252" x2="1520" y2="252" stroke="#1e2a3f"/>
+    <text x="830" y="280" font-size="12" fill="#7c5cff">📁 src/</text>
+    <text x="830" y="304" font-size="12" fill="#7c5cff">📁 docs/</text>
+    <text x="830" y="328" font-size="12" fill="#7c5cff">📁 public/</text>
+    <text x="830" y="352" font-size="12" fill="#94a3b8">📄 package.json</text>
+    <text x="830" y="376" font-size="12" fill="#94a3b8">📄 README.md</text>
+    <text x="830" y="400" font-size="12" fill="#94a3b8">📄 LICENSE</text>
+
+    <rect x="830" y="430" width="690" height="160" rx="8" fill="#0a1118" stroke="#1e2a3f"/>
+    <text x="850" y="458" font-size="14" font-weight="700" fill="#e5edf5">README.md</text>
+    <text x="850" y="486" font-size="12" fill="#94a3b8">Zhi Browser — A Windows AI browser built on Electron.</text>
+    <text x="850" y="508" font-size="12" fill="#94a3b8">Black + Red theme. Trapezoidal tabs. AI-first sidebar.</text>
+    <text x="850" y="540" font-size="12" font-family="Menlo, monospace" fill="#ff6a8a">$ npm run dev</text>
+    <text x="850" y="562" font-size="12" font-family="Menlo, monospace" fill="#ff6a8a">$ npm run build:win</text>
+
+    <rect x="830" y="610" width="220" height="80" rx="8" fill="#162033"/>
+    <text x="848" y="636" font-size="12" font-weight="700" fill="#e5edf5">Issues · 23</text>
+    <text x="848" y="660" font-size="11" fill="#94a3b8">Open · 18 / Closed · 5</text>
+    <rect x="1066" y="610" width="220" height="80" rx="8" fill="#162033"/>
+    <text x="1084" y="636" font-size="12" font-weight="700" fill="#e5edf5">PRs · 7</text>
+    <text x="1084" y="660" font-size="11" fill="#94a3b8">Awaiting review · 3</text>
+    <rect x="1300" y="610" width="220" height="80" rx="8" fill="#162033"/>
+    <text x="1318" y="636" font-size="12" font-weight="700" fill="#e5edf5">Releases</text>
+    <text x="1318" y="660" font-size="11" fill="#94a3b8">v1.4.0 · 3 days ago</text>
+
+    <rect x="830" y="710" width="690" height="14" rx="3" fill="#1e2a3f"/>
+    <rect x="830" y="734" width="500" height="10" rx="3" fill="#1e2a3f"/>
+    <rect x="830" y="754" width="600" height="10" rx="3" fill="#1e2a3f"/>
+    <rect x="830" y="774" width="450" height="10" rx="3" fill="#1e2a3f"/>
+  </g>
+
+  <!-- bottom hint -->
+  <text x="800" y="980" font-family="Inter, sans-serif" font-size="12" fill="#94a3b8" text-anchor="middle" opacity="0.7">⇆ 分屏浏览 · 两个独立工作区，左右各一个浏览器</text>
+</svg>

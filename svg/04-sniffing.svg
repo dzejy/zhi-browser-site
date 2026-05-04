@@ -1,0 +1,115 @@
+<!-- mockups/04-sniffing.svg -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <linearGradient id="gradAccent" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ff6a8a"/><stop offset="50%" stop-color="#cc2a4a"/><stop offset="100%" stop-color="#881a3a"/></linearGradient>
+    <linearGradient id="gradPurple" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#9d7fff"/><stop offset="100%" stop-color="#7c5cff"/></linearGradient>
+    <linearGradient id="gradBg" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#0d1420"/><stop offset="100%" stop-color="#08111e"/></linearGradient>
+    <linearGradient id="gradTitleBar" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#16161f"/><stop offset="100%" stop-color="#0e0e18"/></linearGradient>
+    <radialGradient id="gradGlow" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#ff3a5a" stop-opacity="0.18"/><stop offset="100%" stop-color="#ff3a5a" stop-opacity="0"/></radialGradient>
+    <filter id="blurBg"><feGaussianBlur stdDeviation="6"/></filter>
+  </defs>
+
+  <rect width="1600" height="1000" fill="#06101c"/>
+  <circle cx="120" cy="120" r="380" fill="url(#gradGlow)"/>
+  <circle cx="1480" cy="880" r="380" fill="url(#gradGlow)"/>
+
+  <rect x="50" y="50" width="1500" height="900" rx="16" fill="url(#gradBg)" stroke="#1e2a3f"/>
+  <rect x="50" y="50" width="1500" height="36" rx="16" fill="url(#gradTitleBar)"/>
+  <rect x="50" y="70" width="1500" height="16" fill="url(#gradTitleBar)"/>
+  <circle cx="74" cy="68" r="5" fill="#ff3a5a"/><circle cx="92" cy="68" r="5" fill="#cc2a4a"/><circle cx="110" cy="68" r="5" fill="#881a3a"/>
+
+  <rect x="50" y="86" width="1500" height="32" fill="#0a1118"/>
+  <g font-family="Inter, sans-serif" font-size="12">
+    <path d="M60,118 L72,90 L208,90 L220,118 Z" fill="#1e2a3f" stroke="#ff3a5a"/>
+    <circle cx="82" cy="104" r="5" fill="#fbbf24"/><text x="94" y="108" fill="#fff">B 站 · 视频播放</text>
+    <path d="M220,118 L232,90 L348,90 L360,118 Z" fill="#162033"/>
+    <text x="240" y="108" fill="#94a3b8">推荐</text>
+  </g>
+  <rect x="50" y="118" width="1500" height="36" fill="#0a1118"/>
+  <g font-family="Inter, sans-serif" font-size="11">
+    <rect x="60" y="124" width="22" height="22" rx="4" fill="#162033"/><rect x="86" y="124" width="22" height="22" rx="4" fill="#162033"/><rect x="112" y="124" width="22" height="22" rx="4" fill="#162033"/>
+    <rect x="142" y="124" width="700" height="22" rx="6" fill="#06101c" stroke="#1e2a3f"/>
+    <text x="154" y="139" fill="#94a3b8">https://www.bilibili.com/video/BV1xxx</text>
+    <rect x="852" y="124" width="180" height="22" rx="6" fill="#06101c" stroke="#1e2a3f"/>
+    <text x="864" y="139" fill="#64748b">🔍 Google</text>
+    <circle cx="1056" cy="135" r="9" fill="#162033"/><text x="1052" y="139" fill="#fbbf24">☾</text>
+    <!-- sniffing icon with badge -->
+    <g>
+      <rect x="1080" y="124" width="22" height="22" rx="4" fill="#1e2a3f" stroke="#ff3a5a"/>
+      <rect x="1086" y="129" width="10" height="10" rx="2" fill="none" stroke="#ff6a8a" stroke-width="1.2"/>
+      <rect x="1090" y="133" width="10" height="10" rx="2" fill="none" stroke="#ff6a8a" stroke-width="1.2"/>
+      <circle cx="1102" cy="124" r="8" fill="#ff3a5a"/>
+      <text x="1102" y="128" font-size="10" fill="#fff" text-anchor="middle" font-weight="700">3</text>
+    </g>
+    <circle cx="1130" cy="135" r="9" fill="#162033"/><text x="1126" y="139" fill="#94a3b8">⊞</text>
+  </g>
+
+  <!-- main blurred video page bg -->
+  <g filter="url(#blurBg)" opacity="0.6">
+    <rect x="50" y="154" width="1500" height="796" fill="#06101c"/>
+    <rect x="120" y="200" width="900" height="500" rx="8" fill="#162033"/>
+    <circle cx="570" cy="450" r="40" fill="#ff3a5a" opacity="0.5"/>
+    <polygon points="558,432 558,468 590,450" fill="#fff"/>
+    <rect x="120" y="720" width="900" height="14" rx="3" fill="#1e2a3f"/>
+    <rect x="120" y="744" width="600" height="10" rx="3" fill="#1e2a3f"/>
+    <rect x="120" y="764" width="700" height="10" rx="3" fill="#1e2a3f"/>
+  </g>
+  <rect x="50" y="154" width="1500" height="796" fill="#06101c" opacity="0.45"/>
+
+  <!-- sniffing panel -->
+  <rect x="980" y="180" width="540" height="600" rx="12" fill="#0d1420" stroke="#1e2a3f" stroke-width="1.5" filter="url(#softGlow)"/>
+  <g font-family="Inter, sans-serif">
+    <text x="1004" y="216" font-size="16" font-weight="700" fill="#e5edf5">资源嗅探</text>
+    <rect x="1380" y="196" width="56" height="28" rx="8" fill="#162033" stroke="#1e2a3f"/>
+    <text x="1408" y="214" font-size="12" fill="#e5edf5" text-anchor="middle">刷新</text>
+    <text x="1480" y="216" font-size="18" fill="#94a3b8">×</text>
+
+    <!-- card 1 -->
+    <rect x="1000" y="240" width="500" height="100" rx="10" fill="#162033"/>
+    <rect x="1014" y="266" width="48" height="48" rx="8" fill="#1e2a3f"/>
+    <polygon points="1030,280 1030,300 1048,290" fill="#ff3a5a"/>
+    <text x="1078" y="276" font-size="13" font-weight="700" fill="#e5edf5">38035588643-1-30216.m4s</text>
+    <text x="1078" y="296" font-size="11" fill="#94a3b8">video · 2.8 KB</text>
+    <text x="1078" y="316" font-size="11" fill="#64748b">https://upos-sz-mirrorcosov.bilivideo.com/upgcxc...</text>
+    <rect x="1400" y="252" width="80" height="22" rx="6" fill="#1e2a3f" stroke="#1e2a3f"/>
+    <text x="1440" y="267" font-size="11" fill="#e5edf5" text-anchor="middle">复制</text>
+    <rect x="1400" y="282" width="80" height="22" rx="6" fill="url(#gradAccent)"/>
+    <text x="1440" y="297" font-size="11" fill="#fff" text-anchor="middle" font-weight="600">下载</text>
+
+    <!-- card 2 -->
+    <rect x="1000" y="356" width="500" height="100" rx="10" fill="#162033"/>
+    <rect x="1014" y="382" width="48" height="48" rx="8" fill="#1e2a3f"/>
+    <polygon points="1030,396 1030,416 1048,406" fill="#ff3a5a"/>
+    <text x="1078" y="392" font-size="13" font-weight="700" fill="#e5edf5">38035588643-1-30032.m4s</text>
+    <text x="1078" y="412" font-size="11" fill="#94a3b8">video · 2.9 KB</text>
+    <text x="1078" y="432" font-size="11" fill="#64748b">https://upos-sz-mirrorcosov.bilivideo.com/upgcxc...</text>
+    <rect x="1400" y="368" width="80" height="22" rx="6" fill="#1e2a3f"/><text x="1440" y="383" font-size="11" fill="#e5edf5" text-anchor="middle">复制</text>
+    <rect x="1400" y="398" width="80" height="22" rx="6" fill="url(#gradAccent)"/><text x="1440" y="413" font-size="11" fill="#fff" text-anchor="middle" font-weight="600">下载</text>
+
+    <!-- card 3 -->
+    <rect x="1000" y="472" width="500" height="100" rx="10" fill="#162033"/>
+    <rect x="1014" y="498" width="48" height="48" rx="8" fill="#1e2a3f"/>
+    <polygon points="1030,512 1030,532 1048,522" fill="#ff3a5a"/>
+    <text x="1078" y="508" font-size="13" font-weight="700" fill="#e5edf5">38035588643-1-30016.m4s</text>
+    <text x="1078" y="528" font-size="11" fill="#94a3b8">video · 934 B</text>
+    <text x="1078" y="548" font-size="11" fill="#64748b">https://upos-hz-mirrorakam.akamaized.net/upgcx...</text>
+    <rect x="1400" y="484" width="80" height="22" rx="6" fill="#1e2a3f"/><text x="1440" y="499" font-size="11" fill="#e5edf5" text-anchor="middle">复制</text>
+    <rect x="1400" y="514" width="80" height="22" rx="6" fill="url(#gradAccent)"/><text x="1440" y="529" font-size="11" fill="#fff" text-anchor="middle" font-weight="600">下载</text>
+
+    <!-- card 4 -->
+    <rect x="1000" y="588" width="500" height="100" rx="10" fill="#162033"/>
+    <rect x="1014" y="614" width="48" height="48" rx="8" fill="#1e2a3f"/>
+    <text x="1038" y="644" font-size="14" fill="#fbbf24" text-anchor="middle">♪</text>
+    <text x="1078" y="624" font-size="13" font-weight="700" fill="#e5edf5">audio-30280.m4s</text>
+    <text x="1078" y="644" font-size="11" fill="#94a3b8">audio · 1.2 MB</text>
+    <text x="1078" y="664" font-size="11" fill="#64748b">https://upos-hz-mirrorakam.akamaized.net/audio...</text>
+    <rect x="1400" y="600" width="80" height="22" rx="6" fill="#1e2a3f"/><text x="1440" y="615" font-size="11" fill="#e5edf5" text-anchor="middle">复制</text>
+    <rect x="1400" y="630" width="80" height="22" rx="6" fill="url(#gradAccent)"/><text x="1440" y="645" font-size="11" fill="#fff" text-anchor="middle" font-weight="600">下载</text>
+
+    <text x="1004" y="730" font-size="11" fill="#64748b">嗅探到 4 个资源 · 已自动去重</text>
+    <rect x="1300" y="714" width="200" height="32" rx="8" fill="url(#gradAccent)"/>
+    <text x="1400" y="734" font-size="12" font-weight="600" fill="#fff" text-anchor="middle">全部下载</text>
+  </g>
+
+  <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</svg>
